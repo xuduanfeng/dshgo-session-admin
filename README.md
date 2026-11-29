@@ -30,7 +30,7 @@ artifact cleanup behave exactly like the app's delete action.
 ## Install
 
 Install from the dsh-Go plugin manager with the registry spec
-`dshgo-session-admin@0.1.0` (or `latest`).
+`dshgo-session-admin@latest` (or a pinned version).
 
 Local `.tgz` packages are rejected on HarmonyOS with `OHOS_PLUGIN_UNSUPPORTED`.
 
@@ -64,7 +64,7 @@ MIT
 
 ### 安装
 
-在 **dsh-Go 插件管理器**里用 registry spec 安装：`dshgo-session-admin@0.1.0`（或 `latest`）。
+在 **dsh-Go 插件管理器**里用 registry spec 安装：`dshgo-session-admin@latest`（或钉住某个版本）。
 鸿蒙本机不接受本地 `.tgz` 包（会报 `OHOS_PLUGIN_UNSUPPORTED`）。
 
 ### 许可
