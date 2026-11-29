@@ -1,0 +1,54 @@
+{
+  "name": "dshgo-session-admin",
+  "version": "0.1.0",
+  "description": "List and permanently delete DSH sessions on the device. · 在本机引擎里列出会话、永久删除会话（只删会话记录，不动工作区文件）。",
+  "type": "module",
+  "main": "./lib/plugin.js",
+  "exports": {
+    ".": "./lib/plugin.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.18",
+    "dsh": ">=0.2.0"
+  },
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "session",
+    "delete",
+    "session-management"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xuduanfeng/dshgo-session-admin.git"
+  },
+  "homepage": "https://github.com/xuduanfeng/dshgo-session-admin#readme",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "会话管理（列出/删除）",
+      "en": "Session Admin (list/delete)"
+    },
+    "contributes": {}
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  }
+}
