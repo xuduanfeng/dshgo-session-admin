@@ -1,6 +1,6 @@
 {
   "name": "dshgo-session-admin",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "List and permanently delete DSH sessions on the device. · 在本机引擎里列出会话、永久删除会话（只删会话记录，不动工作区文件）。",
   "type": "module",
   "main": "./lib/plugin.js",
@@ -27,7 +27,10 @@
     "dsh-bundle",
     "session",
     "delete",
-    "session-management"
+    "session-management",
+    "dsh-go",
+    "dshgo",
+    "deepseek-harness"
   ],
   "license": "MIT",
   "repository": {
